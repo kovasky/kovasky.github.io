@@ -1,0 +1,5 @@
+# Keep the Cloudflare Pages mirror and preview subdomains out of search indexes
+https://kovasky-github-io.pages.dev/*
+  X-Robots-Tag: noindex
+https://*.kovasky-github-io.pages.dev/*
+  X-Robots-Tag: noindex

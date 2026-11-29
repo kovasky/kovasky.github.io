@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /index.json
+Disallow: /es/index.json
 
 Sitemap: https://kovasky.me/sitemap.xml

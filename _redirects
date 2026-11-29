@@ -9,3 +9,5 @@
 # the categories taxonomy was removed
 /categories/*               /tags/          301
 /categories                 /tags/          301
+/es/categories/*            /es/tags/       301
+/es/categories              /es/tags/       301
